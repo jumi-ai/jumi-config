@@ -3,13 +3,11 @@
 trusted_senders:
   - kirmanak
   - jumi-ai-sampo[bot]
-  - kirmanak-sampo[bot]
   - jumi-ai-releases[bot]
 
 # followup_ignore_logins: logins skipped for follow-up, in addition to the bot itself.
 # Applies to every jumi-ai repository that does not set its own list; repository entries add to this list.
 followup_ignore_logins:
   - jumi-ai-jumi[bot]
-  - kirmanak-jumi[bot]
   - github-actions[bot]
   - dependabot[bot]
